@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clicker O'yini</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background-color: #f0f0f0;
+            margin-top: 50px;
+        }
+        button {
+            font-size: 30px;
+            padding: 20px 40px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 15px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #45a049;
+        }
+        h1 {
+            font-size: 50px;
+            margin-bottom: 30px;
+        }
+    </style>
+</head>
+<body>
+    <h1 id="score">Score: 0</h1>
+    <button onclick="addScore()">Bos!</button>
+
+    <script>
+        let score = 0;
+        function addScore() {
+            score += 1;
+            document.getElementById('score').innerText = "Score: " + score;
+        }
+    </script>
+</body>
+</html>
